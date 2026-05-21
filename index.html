@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Formulaire de contact académique conforme aux normes R209.">
+    <title>Formulaire de contact | TP1</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <section class="form-card">
+            <header class="form-header">
+                <h1 id="form-title">Formulaire de contact</h1>
+            </header>
+
+            <form action="#" method="POST" class="contact-form" aria-labelledby="form-title">
+                
+                <div class="form-group">
+                    <label for="pseudo" class="form-label">Votre Pseudo <span class="required-star">*</span></label>
+                    <input type="text" id="pseudo" name="pseudo" class="form-input" placeholder="Votre pseudo" required aria-required="true">
+                </div>
+
+                <div class="form-group">
+                    <label for="password" class="form-label">Votre Mot de passe <span class="required-star">*</span></label>
+                    <input type="password" id="password" name="password" class="form-input" placeholder="Votre mot de passe" required aria-required="true">
+                </div>
+
+                <div class="form-group">
+                    <label for="email" class="form-label">Votre e-mail <span class="required-star">*</span></label>
+                    <input type="email" id="email" name="email" class="form-input" placeholder="Votre adresse e-mail" required aria-required="true">
+                </div>
+
+                <div class="form-group">
+                    <label for="subject" class="form-label">Objet du message <span class="required-star">*</span></label>
+                    <select id="subject" name="subject" class="form-select" required aria-required="true">
+                        <option value="question" selected>J'ai une question</option>
+                        <option value="suggestion">Je fais une suggestion</option>
+                        <option value="probleme">Je rencontre un problème</option>
+                        <option value="autre">Autre</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="message" class="form-label">Votre message <span class="required-star">*</span></label>
+                    <textarea id="message" name="message" class="form-textarea" placeholder="Votre message" maxlength="500" required aria-required="true"></textarea>
+                    <div id="char-counter" class="char-counter">Nombre de caractères restants : 500</div>
+                </div>
+
+                <div class="form-group radio-section">
+                    <span class="form-label">Niveau d'urgence <span class="required-star">*</span></span>
+                    <div class="radio-group">
+                        <div class="radio-option">
+                            <input type="radio" id="urgency-urgent" name="urgency" value="urgent" required>
+                            <label for="urgency-urgent">Urgent</label>
+                        </div>
+                        <div class="radio-option">
+                            <input type="radio" id="urgency-normal" name="urgency" value="normal">
+                            <label for="urgency-normal">Normal</label>
+                        </div>
+                        <div class="radio-option">
+                            <input type="radio" id="urgency-lent" name="urgency" value="lent" checked>
+                            <label for="urgency-lent">lent</label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="privacy-group">
+                    <input type="checkbox" id="privacy" name="privacy" class="form-checkbox" required aria-required="true">
+                    <label for="privacy" class="privacy-label">
+                        J'ai lu et j'accepte la <a href="#" class="privacy-link">politique de confidentialité</a> du site.
+                    </label>
+                </div>
+
+                <div class="submit-wrapper">
+                    <button type="submit" class="submit-btn">Envoyer</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
